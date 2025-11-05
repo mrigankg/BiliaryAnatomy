@@ -1,0 +1,862 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biliary Anatomy &amp; Variants - Medical Portal</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-content">
+            <h1>Biliary Anatomy &amp; Anatomical Variants</h1>
+            <div class="header-controls">
+                <button id="searchBtn" class="icon-btn" title="Search">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="m21 21-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <button id="themeToggle" class="icon-btn" title="Toggle Theme">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                </button>
+                <button id="presentationMode" class="icon-btn" title="Presentation Mode">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect>
+                        <line x1="8" y1="21" x2="16" y2="21"></line>
+                        <line x1="12" y1="17" x2="12" y2="21"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Search Panel -->
+    <div id="searchPanel" class="search-panel">
+        <div class="search-panel-content">
+            <input type="text" id="searchInput" placeholder="Search biliary anatomy terms..." class="search-input">
+            <button id="closeSearch" class="close-btn">&times;</button>
+        </div>
+        <div id="searchResults" class="search-results"></div>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+        <nav class="nav">
+            <a href="#home" class="nav-link active" data-section="home">
+                <span class="nav-icon">🏠</span>
+                <span>Home</span>
+            </a>
+            <a href="#normal-anatomy" class="nav-link" data-section="normal-anatomy">
+                <span class="nav-icon">📊</span>
+                <span>Normal Anatomy</span>
+            </a>
+            <a href="#huang" class="nav-link" data-section="huang">
+                <span class="nav-icon">🔬</span>
+                <span>Huang Classification</span>
+            </a>
+            <a href="#cystic" class="nav-link" data-section="cystic">
+                <span class="nav-icon">🧬</span>
+                <span>Cystic Duct Variants</span>
+            </a>
+            <a href="#uncommon" class="nav-link" data-section="uncommon">
+                <span class="nav-icon">⚗️</span>
+                <span>Uncommon Variants</span>
+            </a>
+            <a href="#congenital" class="nav-link" data-section="congenital">
+                <span class="nav-icon">🧪</span>
+                <span>Congenital Anomalies</span>
+            </a>
+            <a href="#clinical" class="nav-link" data-section="clinical">
+                <span class="nav-icon">⚕️</span>
+                <span>Clinical Significance</span>
+            </a>
+            <a href="#imaging" class="nav-link" data-section="imaging">
+                <span class="nav-icon">📷</span>
+                <span>Imaging Modalities</span>
+            </a>
+            <a href="#prevention" class="nav-link" data-section="prevention">
+                <span class="nav-icon">🛡️</span>
+                <span>Prevention Strategies</span>
+            </a>
+            <a href="#statistics" class="nav-link" data-section="statistics">
+                <span class="nav-icon">📈</span>
+                <span>Statistics &amp; Data</span>
+            </a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="section-header">
+                <h2>Welcome to Biliary Anatomy Portal</h2>
+                <p class="subtitle">Comprehensive Reference for Surgeons, Radiologists, and Medical Students</p>
+            </div>
+
+            <div class="intro-box">
+                <h3>About This Portal</h3>
+                <p>This interactive educational portal provides comprehensive information on biliary anatomy and its clinical variants. Based on extensive analysis of 80+ research papers, this resource is designed to support surgical planning, medical education, and clinical decision-making.</p>
+            </div>
+
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-value">56-60%</div>
+                    <div class="stat-label">Normal Anatomy</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">40-44%</div>
+                    <div class="stat-label">Anatomical Variations</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">0.4-0.6%</div>
+                    <div class="stat-label">LC Bile Duct Injury</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-value">5-32%</div>
+                    <div class="stat-label">Post-Transplant Complications</div>
+                </div>
+            </div>
+
+            <div class="nav-guide">
+                <h3>Navigation Guide</h3>
+                <div class="guide-grid">
+                    <div class="guide-item">
+                        <strong>Normal Anatomy:</strong> Explore the standard biliary tree structure and measurements
+                    </div>
+                    <div class="guide-item">
+                        <strong>Classifications:</strong> Review Huang classification and cystic duct variants
+                    </div>
+                    <div class="guide-item">
+                        <strong>Clinical Impact:</strong> Understand implications for surgery and transplantation
+                    </div>
+                    <div class="guide-item">
+                        <strong>Imaging:</strong> Compare diagnostic modalities and their capabilities
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Normal Anatomy Section -->
+        <section id="normal-anatomy" class="section">
+            <div class="section-header">
+                <h2>Normal Biliary Anatomy</h2>
+                <p class="subtitle">Present in 56-60% of population</p>
+            </div>
+
+            <div class="anatomy-visual">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1754754639/pplx_project_search_images/77b39f4711489b151f79468102b7a8ca109f518a.png" alt="Biliary Anatomy Diagram" class="anatomy-image">
+                <p class="image-caption">Segments of the common bile duct including supraduodenal, retroduodenal, retropancreatic, and intraduodenal segments</p>
+            </div>
+
+            <div class="accordion">
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Intrahepatic Biliary System</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="segment-grid">
+                            <div class="segment-card" style="background-color: var(--color-bg-1);">
+                                <h4>Segment I (Caudate)</h4>
+                                <p>Drains to left or right hepatic duct</p>
+                            </div>
+                            <div class="segment-card" style="background-color: var(--color-bg-2);">
+                                <h4>Segments II-III (Left Lateral)</h4>
+                                <p>Form left hepatic duct</p>
+                            </div>
+                            <div class="segment-card" style="background-color: var(--color-bg-3);">
+                                <h4>Segment IV (Left Medial)</h4>
+                                <p>Joins left hepatic duct</p>
+                            </div>
+                            <div class="segment-card" style="background-color: var(--color-bg-4);">
+                                <h4>Segments V, VIII (Right Anterior)</h4>
+                                <p>Form right anterior sectoral duct</p>
+                            </div>
+                            <div class="segment-card" style="background-color: var(--color-bg-5);">
+                                <h4>Segments VI, VII (Right Posterior)</h4>
+                                <p>Form right posterior sectoral duct</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <button class="accordion-header">
+                        <span>Extrahepatic Biliary System</span>
+                        <span class="accordion-icon">+</span>
+                    </button>
+                    <div class="accordion-content">
+                        <div class="extrahepatic-list">
+                            <div class="duct-item">
+                                <div class="duct-name">Right Hepatic Duct</div>
+                                <div class="duct-dimensions">0.9 cm length, 2.6 mm diameter</div>
+                            </div>
+                            <div class="duct-item">
+                                <div class="duct-name">Left Hepatic Duct</div>
+                                <div class="duct-dimensions">1.7 cm length, 3.0 mm diameter</div>
+                            </div>
+                            <div class="duct-item">
+                                <div class="duct-name">Common Hepatic Duct</div>
+                                <div class="duct-dimensions">Formed at porta hepatis</div>
+                            </div>
+                            <div class="duct-item">
+                                <div class="duct-name">Cystic Duct</div>
+                                <div class="duct-dimensions">2-4 cm length, 1-5 mm diameter</div>
+                            </div>
+                            <div class="duct-item">
+                                <div class="duct-name">Common Bile Duct</div>
+                                <div class="duct-dimensions">6-8 cm length, 4-12.5 mm diameter</div>
+                            </div>
+                            <div class="duct-item">
+                                <div class="duct-name">Ampulla of Vater</div>
+                                <div class="duct-dimensions">Enters 2nd part of duodenum</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Huang Classification Section -->
+        <section id="huang" class="section">
+            <div class="section-header">
+                <h2>Huang Classification</h2>
+                <p class="subtitle">Five major anatomical variants of intrahepatic biliary confluence</p>
+            </div>
+
+            <div class="huang-grid">
+                <div class="variant-card">
+                    <div class="variant-header">
+                        <h3>Type A1 - Right Dominant</h3>
+                        <span class="risk-badge risk-low">Low Risk</span>
+                    </div>
+                    <div class="variant-prevalence">45-63%</div>
+                    <div class="variant-body">
+                        <p><strong>Description:</strong> Right posterior duct drains into right anterior duct, forming right hepatic duct which joins left hepatic duct</p>
+                        <p><strong>Features:</strong> Classic Y-shaped confluence</p>
+                    </div>
+                </div>
+
+                <div class="variant-card">
+                    <div class="variant-header">
+                        <h3>Type A2 - Trifurcation</h3>
+                        <span class="risk-badge risk-moderate">Moderate Risk</span>
+                    </div>
+                    <div class="variant-prevalence">11-21.5%</div>
+                    <div class="variant-body">
+                        <p><strong>Description:</strong> Right anterior, right posterior, and left hepatic ducts join at common point</p>
+                        <p><strong>Features:</strong> Three-way junction, absent RHD</p>
+                    </div>
+                </div>
+
+                <div class="variant-card">
+                    <div class="variant-header">
+                        <h3>Type A3 - Left Dominant</h3>
+                        <span class="risk-badge risk-high">High Risk</span>
+                    </div>
+                    <div class="variant-prevalence">12-16%</div>
+                    <div class="variant-body">
+                        <p><strong>Description:</strong> Right posterior duct drains into left hepatic duct before joining right anterior duct</p>
+                        <p><strong>Features:</strong> Crossover anomaly - most common variant</p>
+                    </div>
+                </div>
+
+                <div class="variant-card">
+                    <div class="variant-header">
+                        <h3>Type A4 - Aberrant Right Anterior</h3>
+                        <span class="risk-badge risk-high">High Risk</span>
+                    </div>
+                    <div class="variant-prevalence">3.6-6%</div>
+                    <div class="variant-body">
+                        <p><strong>Description:</strong> Right anterior duct drains into left hepatic duct, joins right posterior duct</p>
+                        <p><strong>Features:</strong> Reverse crossover pattern</p>
+                    </div>
+                </div>
+
+                <div class="variant-card">
+                    <div class="variant-header">
+                        <h3>Type A5</h3>
+                        <span class="risk-badge risk-very-high">Very High Risk</span>
+                    </div>
+                    <div class="variant-prevalence">0-2%</div>
+                    <div class="variant-body">
+                        <p><strong>Description:</strong> Right anterior joins left hepatic duct forming CHD; right posterior drains to cystic duct</p>
+                        <p><strong>Features:</strong> Complex drainage pattern</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cystic Duct Variants Section -->
+        <section id="cystic" class="section">
+            <div class="section-header">
+                <h2>Cystic Duct Variants</h2>
+                <p class="subtitle">Anatomical variations in cystic duct insertion and course</p>
+            </div>
+
+            <div class="filter-controls">
+                <button class="filter-btn active" data-filter="all">All Variants</button>
+                <button class="filter-btn" data-filter="low">Low Risk</button>
+                <button class="filter-btn" data-filter="moderate">Moderate Risk</button>
+                <button class="filter-btn" data-filter="high">High Risk</button>
+                <button class="filter-btn" data-filter="very-high">Very High Risk</button>
+            </div>
+
+            <div class="cystic-grid">
+                <div class="cystic-card" data-risk="low">
+                    <div class="cystic-header">
+                        <h3>Normal Lateral Insertion</h3>
+                        <span class="risk-badge risk-low">Low Risk</span>
+                    </div>
+                    <div class="cystic-prevalence">51.5-77.2%</div>
+                    <p class="cystic-description">Lateral aspect of middle third of extrahepatic bile duct</p>
+                </div>
+
+                <div class="cystic-card" data-risk="high">
+                    <div class="cystic-header">
+                        <h3>Medial Insertion</h3>
+                        <span class="risk-badge risk-high">High Risk</span>
+                    </div>
+                    <div class="cystic-prevalence">10-18%</div>
+                    <p class="cystic-description">Joins left side of common hepatic duct with spiral course</p>
+                </div>
+
+                <div class="cystic-card" data-risk="moderate">
+                    <div class="cystic-header">
+                        <h3>Low Insertion</h3>
+                        <span class="risk-badge risk-moderate">Moderate Risk</span>
+                    </div>
+                    <div class="cystic-prevalence">2-11%</div>
+                    <p class="cystic-description">Joins distal third of extrahepatic duct</p>
+                </div>
+
+                <div class="cystic-card" data-risk="high">
+                    <div class="cystic-header">
+                        <h3>Parallel Course</h3>
+                        <span class="risk-badge risk-high">High Risk</span>
+                    </div>
+                    <div class="cystic-prevalence">1-25%</div>
+                    <p class="cystic-description">Runs alongside CHD for &gt;2 cm</p>
+                </div>
+
+                <div class="cystic-card" data-risk="moderate">
+                    <div class="cystic-header">
+                        <h3>High Insertion</h3>
+                        <span class="risk-badge risk-moderate">Moderate Risk</span>
+                    </div>
+                    <div class="cystic-prevalence">9.3%</div>
+                    <p class="cystic-description">Joins proximal EHBD or at confluence</p>
+                </div>
+
+                <div class="cystic-card" data-risk="very-high">
+                    <div class="cystic-header">
+                        <h3>Insertion into RHD</h3>
+                        <span class="risk-badge risk-very-high">Very High Risk</span>
+                    </div>
+                    <div class="cystic-prevalence">1.7%</div>
+                    <p class="cystic-description">Can be mistaken for CHD during surgery</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Uncommon Variants Section -->
+        <section id="uncommon" class="section">
+            <div class="section-header">
+                <h2>Uncommon Biliary Variants</h2>
+                <p class="subtitle">Rare anatomical variations with significant clinical implications</p>
+            </div>
+
+            <div class="uncommon-list">
+                <div class="uncommon-item">
+                    <div class="uncommon-header">
+                        <h3>Accessory Hepatic Ducts</h3>
+                        <span class="prevalence-tag">~2%</span>
+                    </div>
+                    <div class="uncommon-content">
+                        <p><strong>Clinical Significance:</strong> Bile leak if inadvertently divided</p>
+                        <div class="alert alert-warning">
+                            ⚠️ Requires careful identification during surgery
+                        </div>
+                    </div>
+                </div>
+
+                <div class="uncommon-item">
+                    <div class="uncommon-header">
+                        <h3>Aberrant Right Posterior Duct</h3>
+                        <span class="prevalence-tag">~5%</span>
+                    </div>
+                    <div class="uncommon-content">
+                        <p><strong>Clinical Significance:</strong> High injury risk during cholecystectomy</p>
+                        <div class="alert alert-danger">
+                            🚨 Most commonly injured variant
+                        </div>
+                    </div>
+                </div>
+
+                <div class="uncommon-item">
+                    <div class="uncommon-header">
+                        <h3>Luschka Ducts (Subvesicular)</h3>
+                        <span class="prevalence-tag">Rare</span>
+                    </div>
+                    <div class="uncommon-content">
+                        <p><strong>Clinical Significance:</strong> Postoperative bile leak source</p>
+                        <div class="alert alert-warning">
+                            ⚠️ Often discovered post-operatively
+                        </div>
+                    </div>
+                </div>
+
+                <div class="uncommon-item">
+                    <div class="uncommon-header">
+                        <h3>Double Cystic Duct</h3>
+                        <span class="prevalence-tag">Very Rare</span>
+                    </div>
+                    <div class="uncommon-content">
+                        <p><strong>Clinical Significance:</strong> Complex surgical anatomy</p>
+                        <div class="alert alert-info">
+                            ℹ️ Requires modified surgical approach
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Congenital Anomalies Section -->
+        <section id="congenital" class="section">
+            <div class="section-header">
+                <h2>Congenital Anomalies: Choledochal Cysts</h2>
+                <p class="subtitle">Todani Classification System</p>
+            </div>
+
+            <div class="stats-row">
+                <div class="info-card">
+                    <div class="info-label">Incidence (Asia)</div>
+                    <div class="info-value">1 in 1,000</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-label">Incidence (Western)</div>
+                    <div class="info-value">1 in 10,000-150,000</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-label">Female:Male Ratio</div>
+                    <div class="info-value">4:1</div>
+                </div>
+                <div class="info-card">
+                    <div class="info-label">Malignancy Risk</div>
+                    <div class="info-value">10-15%</div>
+                </div>
+            </div>
+
+            <div class="todani-grid">
+                <div class="todani-card">
+                    <div class="todani-type">Type I</div>
+                    <div class="todani-prevalence">50-80%</div>
+                    <p>Fusiform CBD dilatation</p>
+                </div>
+                <div class="todani-card">
+                    <div class="todani-type">Type II</div>
+                    <div class="todani-prevalence">2%</div>
+                    <p>CBD diverticulum</p>
+                </div>
+                <div class="todani-card">
+                    <div class="todani-type">Type III</div>
+                    <div class="todani-prevalence">1-5%</div>
+                    <p>Choledochocele</p>
+                </div>
+                <div class="todani-card">
+                    <div class="todani-type">Type IV</div>
+                    <div class="todani-prevalence">15-35%</div>
+                    <p>Multiple intra/extrahepatic cysts</p>
+                </div>
+                <div class="todani-card">
+                    <div class="todani-type">Type V</div>
+                    <div class="todani-prevalence">20%</div>
+                    <p>Caroli disease - intrahepatic only</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clinical Significance Section -->
+        <section id="clinical" class="section">
+            <div class="section-header">
+                <h2>Clinical Significance</h2>
+                <p class="subtitle">Implications for Surgery and Transplantation</p>
+            </div>
+
+            <div class="clinical-tabs">
+                <button class="tab-btn active" data-tab="lc">Laparoscopic Cholecystectomy</button>
+                <button class="tab-btn" data-tab="transplant">Liver Transplantation</button>
+            </div>
+
+            <div class="tab-content active" id="lc-tab">
+                <div class="clinical-box">
+                    <div class="clinical-image">
+                        <img src="https://pplx-res.cloudinary.com/image/upload/v1755336796/pplx_project_search_images/e439475176e65cb84f4c4fd0434522cc10023a5f.png" alt="Laparoscopic Cholecystectomy" class="procedure-image">
+                        <p class="image-caption">Biliary anatomy during laparoscopic gallbladder removal</p>
+                    </div>
+                    
+                    <div class="stats-row">
+                        <div class="info-card">
+                            <div class="info-label">Injury Rate</div>
+                            <div class="info-value">0.4-0.6%</div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-label">Risk vs Open</div>
+                            <div class="info-value">2-4x Higher</div>
+                        </div>
+                    </div>
+
+                    <div class="risk-factors-box">
+                        <h3>Risk Factors</h3>
+                        <ul class="risk-list">
+                            <li>Anatomical variations (40-44% of population)</li>
+                            <li>Acute cholecystitis</li>
+                            <li>Chronic inflammation/fibrosis</li>
+                            <li>Obesity</li>
+                            <li>Surgeon inexperience</li>
+                            <li>Misidentification of structures</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="transplant-tab">
+                <div class="clinical-box">
+                    <div class="stats-row">
+                        <div class="info-card">
+                            <div class="info-label">Overall Complications</div>
+                            <div class="info-value">5-32%</div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-label">Living Donor</div>
+                            <div class="info-value">13-36%</div>
+                        </div>
+                        <div class="info-card">
+                            <div class="info-label">Deceased Donor</div>
+                            <div class="info-value">5-15%</div>
+                        </div>
+                    </div>
+
+                    <div class="complications-grid">
+                        <div class="complication-card">
+                            <h4>Anastomotic Strictures</h4>
+                            <div class="complication-stat">Most common (59-87%)</div>
+                            <p><strong>Timing:</strong> 5-8 weeks post-transplant</p>
+                        </div>
+                        <div class="complication-card">
+                            <h4>Non-anastomotic Strictures</h4>
+                            <p><strong>Causes:</strong> Hepatic artery thrombosis, ischemia</p>
+                        </div>
+                        <div class="complication-card">
+                            <h4>Bile Leaks</h4>
+                            <p><strong>Timing:</strong> Early (&lt;4 weeks)</p>
+                        </div>
+                        <div class="complication-card">
+                            <h4>Biliary Stones/Sludge</h4>
+                            <p><strong>Causes:</strong> Stricture, ischemia, infection</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Imaging Modalities Section -->
+        <section id="imaging" class="section">
+            <div class="section-header">
+                <h2>Imaging Modalities</h2>
+                <p class="subtitle">Diagnostic techniques for biliary anatomy evaluation</p>
+            </div>
+
+            <div class="imaging-visual">
+                <img src="https://pplx-res.cloudinary.com/image/upload/v1762108650/pplx_project_search_images/9e37edc9f0992834083be7b905537f0435198a28.png" alt="MRCP Scan" class="imaging-image">
+                <p class="image-caption">MRCP scan showing detailed biliary tree anatomy</p>
+            </div>
+
+            <div class="imaging-grid">
+                <div class="imaging-card">
+                    <div class="imaging-header">
+                        <h3>MRCP</h3>
+                        <div class="sensitivity-badge">90-100% Sensitivity</div>
+                    </div>
+                    <div class="imaging-body">
+                        <div class="pros">
+                            <h4>Advantages</h4>
+                            <ul>
+                                <li>Non-invasive</li>
+                                <li>No radiation</li>
+                                <li>Excellent anatomical detail</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>Disadvantages</h4>
+                            <ul>
+                                <li>Difficult with non-dilated ducts</li>
+                                <li>Motion artifacts</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="imaging-card">
+                    <div class="imaging-header">
+                        <h3>ERCP</h3>
+                        <div class="sensitivity-badge">~100% Sensitivity</div>
+                    </div>
+                    <div class="imaging-body">
+                        <div class="pros">
+                            <h4>Advantages</h4>
+                            <ul>
+                                <li>Gold standard</li>
+                                <li>Therapeutic capability</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>Disadvantages</h4>
+                            <ul>
+                                <li>Invasive</li>
+                                <li>Pancreatitis risk (3-5%)</li>
+                                <li>Radiation exposure</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="imaging-card">
+                    <div class="imaging-header">
+                        <h3>Ultrasound</h3>
+                        <div class="sensitivity-badge">Moderate Sensitivity</div>
+                    </div>
+                    <div class="imaging-body">
+                        <div class="pros">
+                            <h4>Advantages</h4>
+                            <ul>
+                                <li>First-line imaging</li>
+                                <li>Non-invasive</li>
+                                <li>Real-time</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>Disadvantages</h4>
+                            <ul>
+                                <li>Cannot see non-dilated CD</li>
+                                <li>Operator dependent</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="imaging-card">
+                    <div class="imaging-header">
+                        <h3>CT Cholangiography</h3>
+                        <div class="sensitivity-badge">Good Resolution</div>
+                    </div>
+                    <div class="imaging-body">
+                        <div class="pros">
+                            <h4>Advantages</h4>
+                            <ul>
+                                <li>Good spatial resolution</li>
+                            </ul>
+                        </div>
+                        <div class="cons">
+                            <h4>Disadvantages</h4>
+                            <ul>
+                                <li>Radiation exposure</li>
+                                <li>Contrast requirement</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Prevention Strategies Section -->
+        <section id="prevention" class="section">
+            <div class="section-header">
+                <h2>Prevention Strategies</h2>
+                <p class="subtitle">Minimizing bile duct injury during laparoscopic cholecystectomy</p>
+            </div>
+
+            <div class="prevention-grid">
+                <div class="prevention-box">
+                    <h3>Preoperative Measures</h3>
+                    <div class="checklist">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>MRCP for complex cases with suspected variants</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Review patient imaging thoroughly</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Assess risk factors (inflammation, obesity)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Plan surgical approach based on anatomy</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="prevention-box">
+                    <h3>Intraoperative Techniques</h3>
+                    <div class="checklist">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Critical View of Safety (CVS) technique</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Intraoperative cholangiography when indicated</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Avoid excessive dissection near porta hepatis</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Proper retraction of gallbladder infundibulum</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Clear identification before clipping structures</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="prevention-box">
+                    <h3>Technical Innovations</h3>
+                    <div class="checklist">
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Fluorescent cholangiography (ICG)</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>3D laparoscopic visualization</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>Real-time ultrasound guidance</span>
+                        </label>
+                        <label class="checklist-item">
+                            <input type="checkbox">
+                            <span>AI-assisted anatomical recognition</span>
+                        </label>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cvs-box">
+                <h3>Critical View of Safety (CVS) - Gold Standard</h3>
+                <div class="cvs-criteria">
+                    <div class="cvs-item">
+                        <div class="cvs-number">1</div>
+                        <div class="cvs-text">Clear hepatocystic triangle of all adipose and fibrous tissue</div>
+                    </div>
+                    <div class="cvs-item">
+                        <div class="cvs-number">2</div>
+                        <div class="cvs-text">Two and only two structures entering the gallbladder</div>
+                    </div>
+                    <div class="cvs-item">
+                        <div class="cvs-number">3</div>
+                        <div class="cvs-text">Gallbladder separated from liver bed revealing cystic plate</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics & Data Section -->
+        <section id="statistics" class="section">
+            <div class="section-header">
+                <h2>Statistics &amp; Data Analysis</h2>
+                <p class="subtitle">Comprehensive data visualization from 80+ research papers</p>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-container">
+                    <h3>Huang Classification Distribution</h3>
+                    <div style="height: 300px;">
+                        <canvas id="huangChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h3>Normal vs Variant Anatomy</h3>
+                    <div style="height: 300px;">
+                        <canvas id="anatomyPieChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h3>Cystic Duct Variant Prevalence</h3>
+                    <div style="height: 300px;">
+                        <canvas id="cysticChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-container">
+                    <h3>Post-Transplant Complications Timeline</h3>
+                    <div style="height: 300px;">
+                        <canvas id="complicationsChart"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <div class="data-table-container">
+                <h3>Complete Variants Reference Table</h3>
+                <div class="table-controls">
+                    <input type="text" id="tableSearch" placeholder="Search table..." class="table-search">
+                    <button class="btn-secondary" id="exportData">📊 Export Data</button>
+                </div>
+                <div class="table-wrapper">
+                    <table class="data-table" id="variantsTable">
+                        <thead>
+                            <tr>
+                                <th>Variant Type</th>
+                                <th>Prevalence</th>
+                                <th>Risk Level</th>
+                                <th>Clinical Significance</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- Table rows will be populated by JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" title="Back to top">
+        ↑
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p><strong>References:</strong> Based on comprehensive analysis of 80+ research papers</p>
+            <p><strong>Disclaimer:</strong> For educational purposes only. Not for clinical decision-making without proper validation.</p>
+            <p><strong>Last Updated:</strong> November 2025</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>

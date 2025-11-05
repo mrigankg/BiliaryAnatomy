@@ -1,0 +1,280 @@
+
+biliary_anatomy_normal:
+  title: "Normal Biliary Anatomy"
+  prevalence: "56-60% of population"
+  components:
+    - name: "Intrahepatic System"
+      description: "Bile canaliculi → Segmental ducts → Sectoral ducts"
+      segments:
+        - segment: "I (Caudate)"
+          drainage: "Drains to left or right hepatic duct"
+        - segment: "II-III (Left Lateral)"
+          drainage: "Form left hepatic duct"
+        - segment: "IV (Left Medial)"
+          drainage: "Joins left hepatic duct"
+        - segment: "V, VIII (Right Anterior)"
+          drainage: "Form right anterior sectoral duct"
+        - segment: "VI, VII (Right Posterior)"
+          drainage: "Form right posterior sectoral duct"
+    - name: "Extrahepatic System"
+      components:
+        - "Right Hepatic Duct (0.9 cm length, 2.6 mm diameter)"
+        - "Left Hepatic Duct (1.7 cm length, 3.0 mm diameter)"
+        - "Common Hepatic Duct (formed at porta hepatis)"
+        - "Cystic Duct (2-4 cm length, 1-5 mm diameter)"
+        - "Common Bile Duct (6-8 cm length, 4-12.5 mm internal diameter)"
+        - "Ampulla of Vater (enters 2nd part of duodenum)"
+        - "Sphincter of Oddi (controls bile/pancreatic juice flow)"
+
+huang_classification:
+  title: "Huang Classification System"
+  description: "Based on right posterior hepatic duct insertion pattern"
+  types:
+    - type: "A1 (Right Dominant)"
+      prevalence: "45-63%"
+      description: "RPD drains into RAD, forming RHD which joins LHD"
+      surgical_risk: "Low"
+      image_features: "Classic Y-shaped confluence"
+    - type: "A2 (Trifurcation)"
+      prevalence: "11-21.5%"
+      description: "RPD, RAD, and LHD join at common point"
+      surgical_risk: "Moderate"
+      image_features: "Three-way junction, absent RHD"
+    - type: "A3 (Left Dominant)"
+      prevalence: "12-16%"
+      description: "RPD drains into LHD before joining RAD"
+      surgical_risk: "High"
+      image_features: "Crossover anomaly - most common variant"
+    - type: "A4 (Aberrant Right Anterior)"
+      prevalence: "3.6-6%"
+      description: "RAD drains into LHD, joins RPD"
+      surgical_risk: "High"
+      image_features: "Reverse crossover pattern"
+    - type: "A5"
+      prevalence: "0-2%"
+      description: "RAD joins LHD to form CHD; RPD drains to cystic duct"
+      surgical_risk: "Very High"
+      image_features: "Complex drainage pattern"
+
+cystic_duct_variations:
+  title: "Cystic Duct Anatomical Variations"
+  normal_anatomy:
+    description: "Lateral aspect of middle third of EHBD"
+    prevalence: "51.5-77.2%"
+  variants:
+    - type: "Medial Insertion"
+      prevalence: "10-18%"
+      risk: "Dangerous - dissection hazardous near CHD"
+      subtypes: ["Anterior spiral", "Posterior spiral"]
+    - type: "Low Insertion"
+      prevalence: "2-11%"
+      risk: "CBD injury risk if misidentified"
+      description: "Joins distal third of extrahepatic duct"
+    - type: "Parallel Course"
+      prevalence: "1-25%"
+      risk: "Difficult identification during surgery"
+      description: "Runs alongside CHD for >2 cm"
+    - type: "High Insertion"
+      prevalence: "9.3%"
+      description: "Joins proximal EHBD or at confluence"
+    - type: "Insertion into RHD"
+      prevalence: "1.7%"
+      risk: "Very high - can be mistaken for CHD"
+    - type: "Short/Absent Cystic Duct"
+      prevalence: "<1%"
+      description: "Gallbladder drains directly into hepatic duct"
+
+uncommon_variants:
+  title: "Rare and Uncommon Biliary Variants"
+  variants:
+    - name: "Accessory Hepatic Ducts"
+      prevalence: "~2%"
+      description: "Additional duct draining same liver area"
+      significance: "Bile leak if inadvertently divided"
+    - name: "Aberrant Right Posterior Duct"
+      prevalence: "~5%"
+      description: "RPD drains directly into CHD"
+      significance: "High injury risk during cholecystectomy"
+    - name: "Luschka Ducts (Subvesicular)"
+      prevalence: "Rare"
+      description: "Small ducts connecting gallbladder bed to bile ducts"
+      significance: "Postoperative bile leak source"
+    - name: "Double Cystic Duct"
+      prevalence: "Very rare"
+      description: "Two separate cystic ducts from gallbladder"
+    - name: "Hepaticocystic Duct"
+      prevalence: "Extremely rare"
+      description: "CHD enters gallbladder, entire biliary system drains via CD"
+
+congenital_anomalies:
+  title: "Congenital Biliary Anomalies"
+  choledochal_cysts:
+    description: "Cystic dilatations of biliary tree"
+    incidence_asia: "1 in 1,000"
+    incidence_western: "1 in 10,000-150,000"
+    female_predominance: "4:1 ratio"
+    age_presentation: "80% before age 10"
+    todani_classification:
+      - "Type I: Fusiform CBD dilatation (most common, 50-80%)"
+      - "Type II: CBD diverticulum (2%)"
+      - "Type III: Choledochocele (1-5%)"
+      - "Type IV: Multiple intra/extrahepatic cysts (15-35%)"
+      - "Type V: Caroli disease - intrahepatic only (20%)"
+    complications:
+      - "Cholangitis"
+      - "Pancreatitis"
+      - "Malignant transformation (10-15%)"
+      - "Choledocholithiasis"
+    associated_findings:
+      - "Anomalous pancreaticobiliary junction (50-80%)"
+      - "Long common channel"
+
+clinical_significance:
+  title: "Clinical Significance of Biliary Variants"
+  laparoscopic_cholecystectomy:
+    complication_rate: "0.4-0.6%"
+    risk_vs_open: "2-4 times higher"
+    risk_factors:
+      - "Anatomical variations (40-44% of population)"
+      - "Acute cholecystitis"
+      - "Chronic inflammation/fibrosis"
+      - "Obesity"
+      - "Surgeon inexperience"
+      - "Misidentification of structures"
+    prevention_strategies:
+      - "Critical View of Safety (CVS) technique"
+      - "Intraoperative cholangiography"
+      - "MRCP preoperative imaging for complex cases"
+      - "Avoid excessive dissection"
+      - "Proper retraction techniques"
+
+  liver_transplantation:
+    biliary_complications: "5-32%"
+    living_donor_rate: "13-36%"
+    deceased_donor_rate: "5-15%"
+    types:
+      - name: "Anastomotic Strictures"
+        frequency: "Most common (59-87% of strictures)"
+        timing: "Mean 5-8 weeks post-transplant"
+        causes: ["Technical factors", "Ischemia", "Fibrosis"]
+      - name: "Non-anastomotic Strictures"
+        frequency: "Less common"
+        causes: ["Hepatic artery thrombosis", "Ischemia", "Rejection"]
+      - name: "Bile Leaks"
+        timing: "Early (<4 weeks)"
+        causes: ["Technical issues", "T-tube tract"]
+      - name: "Biliary Stones/Sludge"
+        causes: ["Underlying stricture", "Ischemia", "Infection"]
+
+  hepatobiliary_surgery:
+    importance: "Critical for surgical planning"
+    procedures_affected:
+      - "Hepatectomy (liver resection)"
+      - "Segmentectomy"
+      - "Living donor liver harvest"
+      - "Biliary reconstruction"
+    consequences_of_injury:
+      - "Bile leak"
+      - "Biliary cirrhosis"
+      - "Liver atrophy"
+      - "Cholangitis"
+      - "Prolonged hospitalization"
+      - "Mortality (0.1-2%)"
+
+imaging_modalities:
+  title: "Imaging Techniques for Biliary Anatomy"
+  mrcp:
+    name: "Magnetic Resonance Cholangiopancreatography"
+    advantages:
+      - "Non-invasive"
+      - "No radiation exposure"
+      - "No contrast needed (for standard MRCP)"
+      - "Excellent anatomical detail"
+      - "Can visualize ducts proximal to obstruction"
+    sensitivity: "90-100% for anatomical variants"
+    techniques:
+      - "Thick slab (20-150 mm, quick overview)"
+      - "Thin slice (1.5 mm, detailed anatomy)"
+      - "3D volume rendering"
+      - "Maximum Intensity Projection (MIP)"
+    indications:
+      - "Pre-surgical anatomical mapping"
+      - "Living donor evaluation"
+      - "Post-operative complications"
+    limitations:
+      - "Difficult with non-dilated ducts"
+      - "Motion artifact susceptibility"
+
+  ercp:
+    name: "Endoscopic Retrograde Cholangiopancreatography"
+    advantages:
+      - "Gold standard for diagnosis"
+      - "Therapeutic capability"
+      - "Near 100% sensitivity"
+    disadvantages:
+      - "Invasive"
+      - "Radiation exposure"
+      - "Complications: pancreatitis (3-5%), bleeding, perforation"
+      - "Requires sedation"
+    indications:
+      - "Therapeutic interventions"
+      - "Stone removal"
+      - "Stricture dilation"
+      - "Stent placement"
+
+  ultrasound:
+    advantages:
+      - "First-line imaging"
+      - "Non-invasive, no radiation"
+      - "Real-time visualization"
+      - "Widely available"
+    limitations:
+      - "Cannot visualize non-dilated cystic duct"
+      - "Operator dependent"
+      - "Limited by bowel gas, obesity"
+    sensitivity: "Moderate for anatomical variants"
+
+  ct_cholangiography:
+    description: "CT with IV biliary contrast"
+    advantages: "Good spatial resolution"
+    limitations: "Radiation exposure, contrast requirement"
+
+  intraoperative_cholangiography:
+    description: "Real-time fluoroscopy during surgery"
+    advantages: "Direct anatomical visualization"
+    limitations: "Invasive, added operative time"
+    usage: "Selective or routine use debated"
+
+prevention_strategies:
+  title: "Preventing Iatrogenic Biliary Injuries"
+  preoperative:
+    - "MRCP for complex cases, suspected variants"
+    - "Review cross-sectional imaging carefully"
+    - "Patient selection for appropriate surgical approach"
+
+  intraoperative:
+    - "Critical View of Safety (CVS) technique"
+    - "Adequate exposure and visualization"
+    - "Careful dissection close to gallbladder wall"
+    - "Avoid excessive lateral retraction"
+    - "Intraoperative cholangiography when anatomy unclear"
+    - "Fluorescent cholangiography (ICG)"
+    - "Convert to open if anatomy uncertain"
+    - "Clip cystic duct after clear identification"
+
+  technical_innovations:
+    - "Indocyanine green (ICG) fluorescent cholangiography"
+    - "Robotic-assisted cholecystectomy for difficult cases"
+    - "3D laparoscopy"
+    - "Near-infrared fluorescence imaging"
+
+key_statistics:
+  normal_anatomy: "56-60%"
+  anatomical_variations: "40-44%"
+  most_common_variant: "Huang A3 (12-16%)"
+  bile_duct_injury_laparoscopic: "0.4-0.6%"
+  bile_duct_injury_open: "0.1-0.2%"
+  post_transplant_complications: "5-32%"
+  mrcp_sensitivity: "90-100%"
+  ercp_pancreatitis_risk: "3-5%"
+  choledochal_cyst_malignancy: "10-15%"
